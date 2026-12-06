@@ -9,8 +9,8 @@ import WeatherApp from "../assets/PNGs/WeatherApp.png";
 import Checkout from "../assets/PNGs/CheckoutScreen.png";
 import LeipfingerBader from "../assets/PNGs/LeipfingerBader.png";
 import CarrierHub from "../assets/PNGs/CarrierHub.png";
-import { useTheme } from "../components/useTheme";
 import { useEffect } from "react";
+import { useTheme } from "../components/useTheme";
 
 function ProjectImg({ id, src }: { id: string; src: string }) {
   return (
@@ -21,8 +21,7 @@ function ProjectImg({ id, src }: { id: string; src: string }) {
 }
 
 function Projects() {
-  const { theme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
 
   useEffect(() => {
     const starter = document.getElementById("starterCard");

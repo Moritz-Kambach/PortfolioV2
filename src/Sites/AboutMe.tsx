@@ -5,8 +5,7 @@ import { useTheme } from "../components/useTheme";
 import { useEffect } from "react";
 
 function AboutMe() {
-  const { theme, setTheme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
 
   useEffect(() => {
     const starter = document.getElementById("starterCard");

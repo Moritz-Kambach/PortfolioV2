@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { useTheme } from "../../components/useTheme";
 
 import ArrowLeft from "../SVGs/arrowLeft.svg?react";
-import ArrowRight from "../SVGs/arrowRight.svg?react";
+//import ArrowRight from "../SVGs/arrowRight.svg?react";
 import Github from "../SVGs/github.svg?react";
 import ArrowLink from "../SVGs/arrowLink.svg?react";
 import "../../CSS/projectTemplate.css";
@@ -11,8 +11,7 @@ import WeatherAppHome from "./WeatherAppPNGs/WeatherAppHome.png";
 import WeatherAppCurrent from "./WeatherAppPNGs/WeatherAppCurrent.png";
 
 function ProjectWeatherApp() {
-  const { theme, setTheme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
 
   return (
     <div className="projectTemplate">

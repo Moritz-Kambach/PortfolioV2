@@ -1,8 +1,7 @@
 import { useTheme } from "../components/useTheme";
 
 function LegalDisclosure() {
-  const { theme, setTheme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
   return (
     <>
       <span>Legal Disclosure</span>

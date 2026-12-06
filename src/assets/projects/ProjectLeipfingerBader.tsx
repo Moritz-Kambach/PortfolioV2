@@ -2,9 +2,9 @@ import { Link } from "react-router";
 import { useTheme } from "../../components/useTheme";
 
 import ArrowLeft from "../SVGs/arrowLeft.svg?react";
-import ArrowRight from "../SVGs/arrowRight.svg?react";
-import Github from "../SVGs/github.svg?react";
-import ArrowLink from "../SVGs/arrowLink.svg?react";
+// import ArrowRight from "../SVGs/arrowRight.svg?react";
+// import Github from "../SVGs/github.svg?react";
+// import ArrowLink from "../SVGs/arrowLink.svg?react";
 import "../../CSS/projectTemplate.css";
 import ImgSlider from "../../components/ImgSlider";
 import LeipfingerBaderLoginNew from "./LeipfingerBaderPNGs/LeipfingerBaderLoginNew.png";
@@ -15,8 +15,7 @@ import LeipfingerBaderListOld from "./LeipfingerBaderPNGs/LeipfingerBaderListOld
 import LeipfingerBaderControls from "./LeipfingerBaderPNGs/LeipfingerBaderControls.png";
 
 function ProjectLeipfingerBader() {
-  const { theme, setTheme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
 
   return (
     <div className="projectTemplate">

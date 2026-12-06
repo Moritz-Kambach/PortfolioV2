@@ -2,9 +2,9 @@ import { Link } from "react-router";
 import { useTheme } from "../../components/useTheme";
 
 import ArrowLeft from "../SVGs/arrowLeft.svg?react";
-import ArrowRight from "../SVGs/arrowRight.svg?react";
-import Github from "../SVGs/github.svg?react";
-import ArrowLink from "../SVGs/arrowLink.svg?react";
+// import ArrowRight from "../SVGs/arrowRight.svg?react";
+// import Github from "../SVGs/github.svg?react";
+// import ArrowLink from "../SVGs/arrowLink.svg?react";
 import "../../CSS/projectTemplate.css";
 import ImgSlider from "../../components/ImgSlider";
 import CarrierHubLoginNew1 from "./CarrierHubPNGs/CarrierHubLoginNew1.png";
@@ -20,8 +20,7 @@ import CarrierHubLoginNew4 from "./CarrierHubPNGs/CarrierHubLoginNew4.png";
 import CarrierHubLeitfaden from "./CarrierHubPNGs/CarrierHubLeitfaden.png";
 
 function ProjectCarrierHub() {
-  const { theme, setTheme } = useTheme();
-  const currentTheme = theme;
+  useTheme();
 
   return (
     <div className="projectTemplate">
