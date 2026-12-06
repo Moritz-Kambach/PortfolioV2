@@ -1,0 +1,135 @@
+.projectsSection {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+
+  background-color: var(--card-color);
+  border-radius: 2em;
+
+  width: 60%;
+
+  box-sizing: border-box;
+  padding: 2%;
+  margin: 2% 0;
+}
+
+/*-------------------------------
+        Animation
+-------------------------------*/
+[data-reveal] {
+  transform: scale(0.7) translateY(20%);
+  opacity: 0;
+  filter: blur(14px);
+  text-decoration: none;
+
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.1s;
+}
+
+[data-reveal].show {
+  filter: blur(0);
+
+  transform: scale(1) translateY(0%);
+  opacity: 1;
+}
+/*-------------------------------
+        Header Section
+-------------------------------*/
+
+.projectsSectionHeader {
+  margin-bottom: 20px;
+}
+
+.projectHeaderTitle {
+  font-size: var(--text-size-sectionHeadline);
+  font-weight: var(--text-weight-headline);
+  color: var(--text-regular);
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+/*-------------------------------
+        Project Section
+-------------------------------*/
+
+.projectSpacer {
+  width: 100%;
+  height: 1px;
+
+  background-color: var(--text-muted);
+  border-radius: 1px;
+}
+
+.projectCard {
+  width: 100%;
+  height: fit-content;
+
+  box-sizing: border-box;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 1em;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.projectCard:hover {
+  background-color: var(--background-color);
+  cursor: pointer;
+}
+
+.projectImg {
+  width: 20%;
+  aspect-ratio: 16/9;
+  border-radius: 1em;
+}
+
+.projectContent {
+  width: 78%;
+  height: stretch;
+}
+
+.projectHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  font-size: var(--text-size-body);
+  color: var(--text-muted);
+}
+
+.tools {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.tool {
+  padding: 5px 15px;
+  border-radius: 10px;
+  background-color: var(--tool-color);
+  color: #1e1e1e;
+  font-size: var(--text-size-phoneItem);
+}
+
+.projectTitleSection {
+  font-size: var(--text-size-headline);
+  font-weight: var(--text-weight-headline);
+  color: var(--text-regular);
+
+  margin: 5px 0;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.prjectDescription {
+  font-size: var(--text-size-phoneItem);
+  color: var(--text-muted);
+  width: 95%;
+  display: flex;
+}

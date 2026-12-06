@@ -1,0 +1,156 @@
+::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+:root {
+  /*------- Colors --------*/
+  --background-color: #edebee;
+  --card-color: #f5f5f5;
+  --card-color-mirrored: #1e1e1e;
+  --tool-color: #d9d9d9;
+  --CV-color: #9d9d9d;
+  --text-regular: #121212;
+  --text-mirrored: #ededed;
+  --text-muted: #9d9d9d;
+  --icon-regular: #121212;
+  --icon-muted: #9d9d9d;
+  --shadow-color: #121212;
+
+  /*------- Font Family --------*/
+  font-family: "sora", sans-serif;
+
+  /*------- Font Sizes --------*/
+  --text-size-AboutTitle: 100px;
+  --text-size-hero: 70px;
+  --text-size-projectTitle: 50px;
+  --text-size-sectionHeadline: 32px;
+  --text-size-headline: 24px;
+  --text-size-body: 16px;
+  --text-size-phoneItem: 12px;
+  --text-size-noteItem: 10px;
+  --text-size-calItem: 8px;
+
+  /*------- Font Weights --------*/
+  --text-weight-projectTitle: 700;
+  --text-weight-hero: 700;
+  --text-weight-headline: 500;
+  --text-weight-body: 400;
+}
+
+:root[data-theme="WHITEMODE"] {
+  /*------- Colors --------*/
+  --background-color: #121113;
+  --card-color: #1e1e1e;
+  --card-color-mirrored: #f5f5f5;
+  --tool-color: #9d9d9d;
+  --CV-color: #d9d9d9;
+  --text-regular: #ededed;
+  --text-mirrored: #121212;
+  --text-muted: #9d9d9d;
+  --icon-regular: #ededed;
+  --icon-muted: #9d9d9d;
+  --shadow-color: #2c2c2c;
+
+  /*------- Font Family --------*/
+  font-family: "sora", sans-serif;
+
+  /*------- Font Sizes --------*/
+  --text-size-AboutTitle: 100px;
+  --text-size-hero: 70px;
+  --text-size-projectTitle: 50px;
+  --text-size-sectionHeadline: 32px;
+  --text-size-headline: 24px;
+  --text-size-body: 16px;
+  --text-size-phoneItem: 12px;
+  --text-size-noteItem: 10px;
+  --text-size-calItem: 8px;
+
+  /*------- Font Weights --------*/
+  --text-weight-projectTitle: 700;
+  --text-weight-hero: 700;
+  --text-weight-headline: 500;
+  --text-weight-body: 400;
+}
+
+.card {
+  border-radius: 40px;
+  background-color: var(--card-color);
+  transition:
+    background-color 0.5s,
+    color 0.5s;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background-color);
+  transition: background-color 0.5s;
+}
+
+.linkIcon {
+  color: var(--icon-muted);
+}
+
+.returnHome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  width: fit-content;
+
+  font-size: var(--text-size-phoneItem);
+  color: var(--text-regular);
+  text-decoration: none;
+}
+
+.returnHome:hover {
+  text-decoration: underline;
+}
+.arrowHome {
+  transition: transform 0.2s ease;
+}
+.returnHome:hover .arrowHome {
+  transform: translateX(-10px);
+}
+
+::view-transition-group(.hero) {
+  animation-duration: 700ms;
+  animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+  overflow: clip;
+  border-radius: 12px; /* an .projectImg anpassen */
+}
+::view-transition-old(.hero),
+::view-transition-new(.hero) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Seite blendet kurz aus, die neue baut sich nach dem Bildflug auf */
+::view-transition-old(.page) {
+  animation: vt-out 250ms ease both;
+}
+::view-transition-new(.page) {
+  animation: vt-in 500ms 350ms ease both;
+}
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}

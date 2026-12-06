@@ -1,0 +1,198 @@
+.imgSlider {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ---------- Hauptansicht ---------- */
+.sliderViewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+
+  touch-action: pan-y;
+  user-select: none;
+  outline: none;
+}
+
+.sliderViewport:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.sliderTrack {
+  display: flex;
+  width: 100%;
+  will-change: transform;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.sliderSlide {
+  flex: 0 0 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.sliderSlide > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+/* ---------- Vorher / Nachher ---------- */
+.compare {
+  --compare-accent: #fff;
+
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: ew-resize;
+  touch-action: pan-y; /* vertikal scrollen ok, horizontal = Regler */
+}
+
+.compare > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.compareLabel {
+  position: absolute;
+  top: 12px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.compareLabelBefore {
+  left: 12px;
+}
+
+.compareLabelAfter {
+  right: 12px;
+}
+
+.compareHandle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 44px; /* große Trefferfläche */
+  margin-left: -22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+}
+
+/* Trennlinie */
+.compareHandle::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--compare-accent);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+.compareKnob {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #222;
+  background: var(--compare-accent);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s var(--ease-out);
+}
+
+.compare:active .compareKnob,
+.compareHandle:focus-visible .compareKnob {
+  transform: scale(1.1);
+}
+
+.compareHandle:focus-visible .compareKnob {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* ---------- Miniaturen ---------- */
+.sliderThumbs {
+  display: flex;
+  gap: 8px;
+}
+
+.sliderThumb {
+  width: 120px;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  background: none;
+
+  opacity: 0.5;
+  transform: scale(0.96);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s var(--ease-out);
+}
+
+.sliderThumb:hover,
+.sliderThumb.active {
+  opacity: 1;
+}
+
+.sliderThumb.active {
+  transform: scale(1);
+}
+
+.sliderThumb:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.sliderThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- Anzeige ---------- */
+.sliderCounter {
+  margin: 0;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted, #888);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderTrack,
+  .sliderThumb,
+  .compareKnob {
+    transition: none;
+  }
+}

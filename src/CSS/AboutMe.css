@@ -1,0 +1,224 @@
+/*-------------------------------
+        Animations
+-------------------------------*/
+.textSection,
+.aboutMeImg,
+.stats,
+.graduation,
+.workspace {
+  filter: blur(14px);
+  opacity: 0;
+  will-change: transform, opacity, filter;
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.textSection.show,
+.aboutMeImg.show,
+.stats.show,
+.graduation.show,
+.workspace.show {
+  filter: blur(0);
+  transform: translate(0);
+  opacity: 1;
+}
+
+.sectionAboutMe {
+  height: 84vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 8vh 5%;
+}
+
+.sectionAboutMeTop {
+  height: 70%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 2%;
+  grid-row-gap: 0px;
+}
+
+.textSection {
+  grid-area: 1 / 1 / 2 / 3;
+
+  margin-top: 10px;
+  margin-left: 5%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transform: translate(-50%, -25%);
+}
+
+.aboutMeTitle {
+  font-size: var(--text-size-AboutTitle);
+  font-weight: 600;
+  color: var(--text-regular);
+  margin: 4% 0;
+}
+
+.aboutMeDesc {
+  width: 60%;
+  color: var(--text-regular);
+  font-size: var(--text-size-body);
+  margin-top: 0;
+  margin-bottom: 3%;
+}
+
+.downloadCV {
+  width: fit-content;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  background-color: var(--CV-color);
+  font-weight: var(--text-weight-headline);
+  border-radius: 40px;
+
+  padding: 15px 30px;
+  margin-top: 15%;
+
+  transition: all 0.2s ease;
+}
+
+.arrowCV {
+  transform: rotate(-90deg);
+}
+
+.downloadCV:hover {
+  cursor: pointer;
+  background-color: var(--card-color-mirrored);
+  color: var(--text-mirrored);
+  transform: scale(1.01);
+  transform: translateY(-2px);
+  box-shadow:
+    0 2px 4px color-mix(in srgb, var(--shadow-color) 10%, transparent),
+    0 14px 24px -6px color-mix(in srgb, var(--shadow-color) 18%, transparent),
+    0 32px 48px -16px color-mix(in srgb, var(--shadow-color) 30%, transparent);
+}
+
+.aboutMeImg {
+  grid-area: 1 / 3 / 2 / 4;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 2em;
+
+  transform: translate(100%, -50%);
+}
+
+.aboutMeImg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../assets/PNGs/IMG_1853.JPEG");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transition: transform 0.5s ease;
+}
+
+.aboutMeImg:hover::before {
+  transform: scale(1.1);
+}
+
+.sectionAboutMeBottom {
+  height: 15%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 2%;
+  grid-row-gap: 0px;
+}
+
+.stats {
+  grid-area: 1 / 1 / 2 / 2;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+
+  background-color: var(--card-color);
+  border-radius: 2em;
+
+  box-sizing: border-box;
+  padding: 20px;
+
+  transform: translate(-100%, 100%);
+
+  p {
+    color: var(--text-regular);
+    font-size: 50px;
+    font-weight: var(--text-weight-headline);
+    margin: 0;
+  }
+
+  span {
+    color: var(--text-regular);
+    font-size: var(--text-size-body);
+  }
+}
+
+.graduation {
+  grid-area: 1 / 2 / 2 / 3;
+
+  background-color: var(--card-color);
+  border-radius: 2em;
+
+  box-sizing: border-box;
+  padding: 20px;
+
+  transform: translateY(100%);
+
+  span {
+    color: var(--text-muted);
+    font-size: var(--text-size-body);
+  }
+
+  p {
+    color: var(--text-regular);
+    font-size: var(--text-size-sectionHeadline);
+    font-weight: var(--text-weight-headline);
+    margin: 10px 0;
+  }
+
+  div {
+    color: var(--text-regular);
+    font-size: var(--text-size-body);
+  }
+}
+
+.workspace {
+  grid-area: 1 / 3 / 2 / 4;
+
+  background-color: var(--card-color);
+  border-radius: 2em;
+
+  box-sizing: border-box;
+  padding: 20px;
+
+  transform: translate(100%, 100%);
+
+  span {
+    color: var(--text-muted);
+    font-size: var(--text-size-body);
+  }
+
+  p {
+    color: var(--text-regular);
+    font-size: var(--text-size-sectionHeadline);
+    font-weight: var(--text-weight-headline);
+    margin: 10px 0;
+  }
+}
