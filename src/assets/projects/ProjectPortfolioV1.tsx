@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { useTheme } from "../../components/useTheme";
 
 import ArrowLeft from "../SVGs/arrowLeft.svg?react";
-//import ArrowRight from "../SVGs/arrowRight.svg?react";
+import ArrowRight from "../SVGs/arrowRight.svg?react";
 import Github from "../SVGs/github.svg?react";
 import ArrowLink from "../SVGs/arrowLink.svg?react";
 import "../../CSS/projectTemplate.css";
@@ -42,20 +42,20 @@ function ProjectPortfolioV1() {
             <ArrowLink width={20} height={20} className="arrow" />
           </div>
 
-          {/*<div className="demoLinkButton">
+          <div className="demoLinkButton">
             <a
-              href="https://github.com/Moritz-Kambach"
+              href="https://portfolio-v1-ten-teal.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="demoLink"
             ></a>
             <span>Live Demo</span>
             <ArrowRight width={18} height={18} className="demoIcon" />
-          </div> */}
-
-          <div className="demoError ">
-            <span>No live demo connected</span>
           </div>
+
+          {/* <div className="demoError ">
+            <span>No live demo connected</span>
+          </div> */}
         </div>
       </div>
 

@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import { Link } from "react-router";
 
 import "../CSS/StartScreen.css";
+import CV from "../assets/Lebenslauf.pdf";
 
 import ArrowLink from "../assets/SVGs/arrowLink.svg?react";
 import Download from "../assets/SVGs/download.svg?react";
@@ -241,7 +242,7 @@ function StartScreen() {
               <div className="aboutImg"></div>
 
               <div className="downloadLink">
-                <a href="" download className="downloadText">
+                <a href={CV} download className="downloadText">
                   Download CV
                 </a>
                 <Download width={18} height={18} className="downloadIcon" />

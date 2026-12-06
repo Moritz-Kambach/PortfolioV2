@@ -79,8 +79,10 @@
   gap: 15px;
 
   background-color: var(--CV-color);
+  color: #121212;
   font-weight: var(--text-weight-headline);
   border-radius: 40px;
+  text-decoration: none;
 
   padding: 15px 30px;
   margin-top: 15%;
@@ -119,7 +121,7 @@
   position: absolute;
   inset: 0;
 
-  background-image: url("../assets/PNGs/IMG_1853.JPEG");
+  background-image: url("../assets/PNGs/MeFull.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

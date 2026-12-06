@@ -491,7 +491,8 @@
   align-self: center;
 
   border-radius: 50%;
-  background-color: grey;
+  background-image: url(../assets//PNGs/MeFace.png);
+  background-size: cover;
 }
 
 .downloadLink {

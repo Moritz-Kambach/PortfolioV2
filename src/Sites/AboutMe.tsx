@@ -1,4 +1,5 @@
 import "../CSS/AboutMe.css";
+import CV from "../assets/Lebenslauf.pdf";
 import { Link } from "react-router";
 import ArrowLeft from "../assets/SVGs/arrowLeft.svg?react";
 import { useTheme } from "../components/useTheme";
@@ -63,17 +64,17 @@ function AboutMe() {
             </Link>
             <p className="aboutMeTitle">Hi, I'm MORITZ</p>
             <p className="aboutMeDesc">
-              I'm at Hochschule Mittweida, building websites that bring ideas to
-              life.
+              I'm an aspiring web developer and student at Hochschule Mittweida.
             </p>
             <p className="aboutMeDesc">
-              From the first concept to the final detail, I focus on clear
-              design and thoughtful development.
+              I focuse on building modern web applications with React. With that
+              in mind, I've already delivered real client projects, combining
+              solid technical implementation with clean, user-friendly design.
             </p>
-            <div className="downloadCV">
+            <a href={CV} download className="downloadCV">
               <span>Download CV</span>
               <ArrowLeft width={22} height={22} className="arrowCV" />
-            </div>
+            </a>
           </div>
           <div className="aboutMeImg"></div>
         </div>
