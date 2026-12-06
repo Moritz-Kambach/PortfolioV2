@@ -9,7 +9,7 @@ import "../../CSS/projectTemplate.css";
 import ImgSlider from "../../components/ImgSlider";
 import CatFlixHome from "./CatflixPNGs/CatFlixHome.png";
 import CatFlixLogin from "./CatflixPNGs/CatFlixLogin.png";
-import CatFlixSignIn from "./CatflixPNGs/CatFlixSignIn.png";
+import CatFlixSignIn from "./CatflixPNGs/CatFlixSignin.png";
 
 function ProjectCatFlix() {
   useTheme();
