@@ -1,4 +1,3 @@
-import { ViewTransition } from "react";
 import { Routes, Route } from "react-router";
 import "./App.css";
 import { LoadingScreen } from "./components/LoadingScreen";
