@@ -446,6 +446,7 @@
 
 .aboutCard {
   width: 45%;
+  aspect-ratio: 1 / 1;
   height: 100%;
 
   box-sizing: border-box;
@@ -522,6 +523,7 @@
 
 .socialsCard {
   width: 45%;
+  aspect-ratio: 1 / 1;
   height: 100%;
 
   box-sizing: border-box;

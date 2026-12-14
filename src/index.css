@@ -30,6 +30,8 @@ html {
   --text-size-sectionHeadline: 32px;
   --text-size-headline: 24px;
   --text-size-body: 16px;
+  --text-size-return: 16px;
+    --text-size-aboutText: 14px;
   --text-size-phoneItem: 12px;
   --text-size-noteItem: 10px;
   --text-size-calItem: 8px;
@@ -54,26 +56,6 @@ html {
   --icon-regular: #ededed;
   --icon-muted: #9d9d9d;
   --shadow-color: #2c2c2c;
-
-  /*------- Font Family --------*/
-  font-family: "sora", sans-serif;
-
-  /*------- Font Sizes --------*/
-  --text-size-AboutTitle: 100px;
-  --text-size-hero: 70px;
-  --text-size-projectTitle: 50px;
-  --text-size-sectionHeadline: 32px;
-  --text-size-headline: 24px;
-  --text-size-body: 16px;
-  --text-size-phoneItem: 12px;
-  --text-size-noteItem: 10px;
-  --text-size-calItem: 8px;
-
-  /*------- Font Weights --------*/
-  --text-weight-projectTitle: 700;
-  --text-weight-hero: 700;
-  --text-weight-headline: 500;
-  --text-weight-body: 400;
 }
 
 .card {
@@ -101,7 +83,7 @@ body {
 
   width: fit-content;
 
-  font-size: var(--text-size-phoneItem);
+  font-size: var(  --text-size-return);
   color: var(--text-regular);
   text-decoration: none;
 }
@@ -152,5 +134,86 @@ body {
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none;
+  }
+}
+
+
+/*---------------------------
+      Responive Design
+----------------------------*/
+
+@media (max-width: 450px) { /* Mobile */
+  :root {
+      --text-size-AboutTitle: 100px;
+  --text-size-hero: 70px;
+  --text-size-projectTitle: 50px;
+  --text-size-sectionHeadline: 32px;
+  --text-size-headline: 24px;
+  --text-size-body: 16px;
+    --text-size-return: 16px;
+  --text-size-aboutText: 14px;
+  --text-size-phoneItem: 12px;
+  --text-size-noteItem: 10px;
+  --text-size-calItem: 8px;
+  }
+
+  /*-------------------------------
+        Grid System
+-------------------------------*/
+
+  .heroGrid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, auto);
+  }
+
+  /* Wrapper "auflösen": die Kinder hängen direkt im heroGrid */
+  .leftGrid,
+  .middleGrid,
+  .rightGrid {
+    display: contents;
+  }
+
+  .heroText     { grid-area: 1 / 1 / 2 / 2; }
+  .skillCard    { grid-area: 2 / 1 / 3 / 2; }
+  .middleCards  { grid-area: 3 / 1 / 4 / 2; }
+  .projectsCard { grid-area: 4 / 1 / 5 / 2; }
+  .contactCard  { grid-area: 5 / 1 / 6 / 2; }
+
+}
+
+@media (max-width: 768px) { /* Tablet */
+  :root {
+      --text-size-AboutTitle: 100px;
+  --text-size-hero: 70px;
+  --text-size-projectTitle: 50px;
+  --text-size-sectionHeadline: 32px;
+  --text-size-headline: 24px;
+  --text-size-body: 16px;
+    --text-size-return: 16px;
+  --text-size-aboutText: 14px;
+  --text-size-phoneItem: 12px;
+  --text-size-noteItem: 10px;
+  --text-size-calItem: 8px;
+
+  }
+}
+
+@media (max-width: 1440px) { /* Laptop */
+  :root {
+      --text-size-AboutTitle: 80px;
+  --text-size-hero: 50px;
+  --text-size-projectTitle: 38px;
+  --text-size-sectionHeadline: 24px;
+  --text-size-headline: 20px;
+  --text-size-body: 12px;
+  --text-size-return: 12px;
+  --text-size-aboutText: 14px;
+  --text-size-phoneItem: 9px;
+  --text-size-noteItem: 8px;
+  --text-size-calItem: 7px;
+  }
+
+  .phoneOverlay {
+    width: 65%;
   }
 }

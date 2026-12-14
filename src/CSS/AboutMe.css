@@ -66,7 +66,7 @@
 .aboutMeDesc {
   width: 60%;
   color: var(--text-regular);
-  font-size: var(--text-size-body);
+  font-size: var(--text-size-aboutText);
   margin-top: 0;
   margin-bottom: 3%;
 }
@@ -161,7 +161,7 @@
 
   p {
     color: var(--text-regular);
-    font-size: 50px;
+    font-size: var(--text-size-projectTitle);
     font-weight: var(--text-weight-headline);
     margin: 0;
   }

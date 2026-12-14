@@ -1,7 +1,6 @@
 .projectsSection {
   display: flex;
   flex-direction: column;
-  justify-self: center;
 
   background-color: var(--card-color);
   border-radius: 2em;
@@ -10,7 +9,7 @@
 
   box-sizing: border-box;
   padding: 2%;
-  margin: 2% 0;
+  margin: 2% auto;
 }
 
 /*-------------------------------

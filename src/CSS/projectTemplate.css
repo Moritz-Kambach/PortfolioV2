@@ -1,9 +1,9 @@
 .projectTemplate {
   width: 60%;
-  margin: 2% 0;
+  margin: 2% auto;
   display: flex;
   flex-direction: column;
-  justify-self: center;
+
 }
 
 .templateHeader {
@@ -113,6 +113,7 @@
 .demoError,
 .githubError {
   text-align: center;
+  font-size: var(--text-size-body);
   color: var(--text-muted);
 }
 
