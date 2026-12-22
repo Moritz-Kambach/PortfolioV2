@@ -1,4 +1,4 @@
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 import { Routes, Route } from "react-router";
 import "./App.css";
 import { LoadingScreen } from "./components/LoadingScreen";
@@ -37,7 +37,7 @@ function App() {
         <Route path="/legalDisclosure" element={<LegalDisclosure />} />
         <Route path="/privacy" element={<Privacy />} />
       </Routes>
-      
+
       <Analytics />
     </>
   );
